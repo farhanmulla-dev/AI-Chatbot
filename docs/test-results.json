@@ -1,0 +1,142 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "testResults": [
+    {
+      "id": "TC-01",
+      "description": "Initial Welcome Screen & Quick Replies",
+      "input": "Open application URL",
+      "expected": "Displays CampusConnect welcome greeting and 10 suggested topic buttons",
+      "actual": "Welcome message rendered with 10 quick-reply topic buttons",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-02",
+      "description": "Admission Information (Free-Text + Enter Key)",
+      "input": "How can I apply for admission?",
+      "expected": "Explains 6-step admission process and asks an eligibility follow-up",
+      "actual": "Matched \"Admission Information\"; displayed 6-step process and follow-up question",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-03",
+      "description": "Alternative Admission Phrasings & Send Button",
+      "input": "4 varied admission queries via Send button",
+      "expected": "All 4 phrasings resolve to Admission Information intent",
+      "actual": "All 4 phrasings matched Admission Information",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-04",
+      "description": "Courses & Programs (Quick-Reply Click)",
+      "input": "Click \"Courses\" quick-reply button",
+      "expected": "Displays illustrative UG and PG program categories clearly labeled as sample info",
+      "actual": "Matched \"Courses & Programs\"; shows UG & PG categories with illustrative label",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-05",
+      "description": "Fee Information & Payment Guidance",
+      "input": "What is the college fee?",
+      "expected": "Resolves to \"Fee & Payment Guidance\" with accurate guidance",
+      "actual": "Matched \"Fee & Payment Guidance\"; response includes \"Accounts Department\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-06",
+      "description": "Library Facilities & Sample Timings",
+      "input": "What are the library timings?",
+      "expected": "Resolves to \"Library Facilities & Timings\" with accurate guidance",
+      "actual": "Matched \"Library Facilities & Timings\"; response includes \"Sample Library Timings (Illustrative)\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-07",
+      "description": "Examination Information & Notices",
+      "input": "When are the examinations?",
+      "expected": "Resolves to \"Examination Information\" with accurate guidance",
+      "actual": "Matched \"Examination Information\"; response includes \"Examination Department\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-08",
+      "description": "Scholarships & Financial Assistance",
+      "input": "Are scholarships available?",
+      "expected": "Resolves to \"Scholarships & Financial Aid\" with accurate guidance",
+      "actual": "Matched \"Scholarships & Financial Aid\"; response includes \"Merit-Based Assistance\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-09",
+      "description": "Hostel Facilities Inquiry",
+      "input": "Does the college provide hostel facilities?",
+      "expected": "Resolves to \"Hostel Facilities\" with accurate guidance",
+      "actual": "Matched \"Hostel Facilities\"; response includes \"Hostel Office\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-10",
+      "description": "Transportation Facilities Inquiry",
+      "input": "Is college transportation available?",
+      "expected": "Resolves to \"Transportation Facilities\" with accurate guidance",
+      "actual": "Matched \"Transportation Facilities\"; response includes \"Transport Department\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-11",
+      "description": "Campus Facilities Overview",
+      "input": "What facilities are available on campus?",
+      "expected": "Resolves to \"Campus Facilities\" with accurate guidance",
+      "actual": "Matched \"Campus Facilities\"; response includes \"Computer Laboratories\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-12",
+      "description": "Contact Support Directory",
+      "input": "How can I contact the college?",
+      "expected": "Resolves to \"Contact & Student Support\" with accurate guidance",
+      "actual": "Matched \"Contact & Student Support\"; response includes \"Sample Demo Email\"",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-13",
+      "description": "Unsupported Query Fallback Handling",
+      "input": "Can you book me a flight?",
+      "expected": "Displays polite fallback message and shows all 10 available topics",
+      "actual": "Matched \"Fallback Response\"; rendered fallback notice and 10 topic buttons",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-14",
+      "description": "Multi-Turn Conversation, Keyword Disambiguation & Persistence",
+      "input": "Admissions -> Eligibility follow-up -> \"What is the hostel fee?\" -> Page Reload",
+      "expected": "Disambiguates \"hostel fee\" to Hostel Facilities and preserves history after reload",
+      "actual": "Resolved \"hostel fee\" to \"Hostel Facilities\"; 7/7 messages persisted after reload",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-15",
+      "description": "Conversation Reset Functionality",
+      "input": "Click \"Reset Chat\" button",
+      "expected": "Clears history and restores the single initial welcome message",
+      "actual": "Conversation reset cleanly; 1 welcome message displayed",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-16",
+      "description": "Mobile Responsive Layout & Topic Drawer (390x844)",
+      "input": "Resize viewport to 390x844, send query, toggle mobile sidebar",
+      "expected": "No horizontal overflow; responsive layout and slide-over topic drawer work cleanly",
+      "actual": "Horizontal overflow: false; mobile drawer opened and closed smoothly",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-17",
+      "description": "Browser Console & Runtime Error Check",
+      "input": "Inspect browser console & uncaught page errors across all interactions",
+      "expected": "Zero console errors and zero uncaught exceptions",
+      "actual": "Console errors: 0, Page errors: 0",
+      "status": "PASS"
+    }
+  ]
+}
